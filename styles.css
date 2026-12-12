@@ -455,7 +455,7 @@ img {
     letter-spacing: .08em;
 }
 
-/* New experience card layout */
+/* Experience card layout */
 
 .timeline-card {
     display: flex;
@@ -530,8 +530,6 @@ img {
 .timeline-content li {
     padding: 3px 0;
 }
-
-/* Company logos */
 
 /* Company logos */
 
@@ -881,6 +879,121 @@ img {
 }
 
 /* ------------------------------
+   Beyond the Code
+------------------------------ */
+
+#beyond-code {
+    background: var(--surface-raised);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+.hobby-scroll {
+    display: flex;
+    gap: 24px;
+
+    overflow-x: auto;
+    padding: 10px 2px 24px;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--accent) var(--surface);
+}
+
+.hobby-card {
+    display: flex;
+    flex-direction: column;
+
+    flex: 0 0 280px;
+    min-width: 0;
+
+    overflow: hidden;
+
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+
+    scroll-snap-align: start;
+
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+.hobby-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent);
+}
+
+/* Photo area - only the top of the card */
+
+.hobby-image {
+    position: relative;
+    flex: 0 0 210px;
+
+    width: 100%;
+    height: 210px;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--surface-raised);
+    color: var(--subtle);
+
+    font-size: .7rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.hobby-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+/* Text area - underneath the photo */
+
+.hobby-info {
+    flex: 1;
+    padding: 20px;
+}
+
+.hobby-info h3 {
+    margin: 0 0 8px;
+    font: 600 1.1rem "Space Grotesk", sans-serif;
+}
+
+.hobby-info p {
+    margin: 0;
+
+    color: var(--muted);
+    font-size: .85rem;
+    line-height: 1.7;
+}
+
+.hobby-scroll-hint {
+    margin-top: 12px;
+
+    color: var(--subtle);
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+}
+
+.hobby-scroll-hint span {
+    margin-left: 6px;
+    color: var(--accent);
+}
+
+/* ------------------------------
    Contact
 ------------------------------ */
 
@@ -1080,7 +1193,7 @@ img {
         padding: 25px 0;
     }
 
-    /* New experience card mobile layout */
+    /* Experience card mobile layout */
 
     .timeline-card {
         gap: 16px;
@@ -1120,6 +1233,22 @@ img {
 
     .education-card h3 {
         font-size: 1.2rem;
+    }
+
+    /* Beyond the Code mobile layout */
+
+    #beyond-code {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .hobby-card {
+        flex-basis: 250px;
+    }
+
+    .hobby-image {
+        flex-basis: 185px;
+        height: 185px;
     }
 
     .contact-section {
