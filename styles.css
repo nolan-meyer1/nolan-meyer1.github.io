@@ -409,14 +409,25 @@ img {
 }
 
 .tag-list li {
-    padding: 5px 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
 
+    padding: 5px 10px;
     border: 1px solid var(--line);
     border-radius: 4px;
 
     color: #c4c4c6;
     font-size: .75rem;
     line-height: 1.5;
+}
+
+.tag-list li img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
 }
 
 /* ------------------------------
