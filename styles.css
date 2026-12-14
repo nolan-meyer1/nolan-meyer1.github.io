@@ -1284,3 +1284,27 @@ img {
         transition-duration: .01ms !important;
     }
 }
+
+[hidden] {
+    display: none !important;
+}
+
+.hero-links img,
+.footer-links img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    display: block;
+}
+
+.hero-links a,
+.footer-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-links a:hover,
+.footer-links a:hover {
+    opacity: 0.7;
+}
