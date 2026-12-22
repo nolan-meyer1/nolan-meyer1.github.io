@@ -1405,3 +1405,19 @@ button:focus-visible {
         animation-iteration-count: 1 !important;
     }
 }
+
+/* Project video */
+.project-image:has(video) {
+    overflow: hidden;
+    min-height: 0;
+    padding: 0;
+}
+
+.project-image video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    transform: translateY(1%) scale(1.16); /* trims the black border */
+}
